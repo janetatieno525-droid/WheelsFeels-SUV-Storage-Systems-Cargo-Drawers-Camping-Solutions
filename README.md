@@ -169,6 +169,6 @@ For safe and practical use of vehicle storage products:
 About This Repository
 This repository provides a structured informational overview of WheelsFeels SUV storage systems and camping solutions. It is intended to help readers understand product categories, vehicle fitment considerations, installation approach, and common questions.
 
-
+It is not a replacement for the official product listings, installation instructions, warranty terms, or direct manufacturer support. Product details and availability may change. Confirm current information with WheelsFeels before making a purchase or installation decision.
 
 Official website: https://wheelsfeels.com/
